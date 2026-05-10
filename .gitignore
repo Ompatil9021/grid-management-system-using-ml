@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv312/
+venv312/**
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Data, models, outputs
+models/*.keras
+models/*.h5
+*.npy
+outputs/
+data/*.csv
+
+# Misc
+*.log
+.DS_Store
